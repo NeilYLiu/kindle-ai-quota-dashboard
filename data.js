@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T13:57:39.593+08:00",
+  "updatedAt": "2026-12-01T14:07:49.056+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
     "iconKey": "rain",
-    "tempC": 21,
+    "tempC": 22,
     "feelsLikeC": 21,
-    "humidity": 47,
+    "humidity": 44,
     "windKph": 4,
     "windDir": "南东南风",
-    "place": "Pootung",
-    "observedAt": "2026-12-01T13:57:31.392+08:00",
-    "fetchedAt": "2026-12-01T13:57:39.593+08:00",
+    "place": "Shanghaishih",
+    "observedAt": "2026-12-01T14:07:46.008+08:00",
+    "fetchedAt": "2026-12-01T14:07:49.056+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T13:57:31.434+08:00"
+      "lastAttemptAt": "2026-12-01T14:07:46.046+08:00"
     },
     "codex": {
       "ok": true,
@@ -51,10 +51,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 88,
-          "resetAt": "2026-12-02T03:51:16.000+08:00"
+          "resetAt": "2026-12-02T03:51:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T13:57:31.452+08:00",
+      "fetchedAt": "2026-12-01T14:07:46.067+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T13:57:31.454+08:00"
+      "lastAttemptAt": "2026-12-01T14:07:46.069+08:00"
     },
     "claude72": {
       "ok": true,
@@ -84,13 +84,11 @@ window.DASH_DATA = {
         {
           "name": "7天",
           "usedPct": 35,
-          "resetAt": "2026-12-06T20:00:00.382+08:00"
+          "resetAt": "2026-12-06T19:59:59.717+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T13:47:22.305+08:00",
-      "error": "SSH 连接超时（机器不在线或网络不通）",
-      "stale": true,
-      "lastAttemptAt": "2026-12-01T13:57:31.455+08:00"
+      "fetchedAt": "2026-12-01T14:07:46.069+08:00",
+      "error": null
     }
   },
   "providerTypes": {
