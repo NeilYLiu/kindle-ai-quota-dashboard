@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T15:29:46.210+08:00",
+  "updatedAt": "2026-12-01T15:39:54.687+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
     "iconKey": "rain",
     "tempC": 22,
     "feelsLikeC": 21,
-    "humidity": 44,
+    "humidity": 47,
     "windKph": 4,
-    "windDir": "南东南风",
-    "place": "Shanghaishih",
-    "observedAt": "2026-12-01T15:29:38.811+08:00",
-    "fetchedAt": "2026-12-01T15:29:46.210+08:00",
+    "windDir": "东风",
+    "place": "Pootung",
+    "observedAt": "2026-12-01T15:39:52.505+08:00",
+    "fetchedAt": "2026-12-01T15:39:54.687+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T15:29:38.849+08:00"
+      "lastAttemptAt": "2026-12-01T15:39:52.540+08:00"
     },
     "codex": {
       "ok": true,
@@ -51,10 +51,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 90,
-          "resetAt": "2026-12-02T03:51:16.000+08:00"
+          "resetAt": "2026-12-02T03:51:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:29:38.873+08:00",
+      "fetchedAt": "2026-12-01T15:39:52.557+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T15:29:38.875+08:00"
+      "lastAttemptAt": "2026-12-01T15:39:52.559+08:00"
     },
     "claude72": {
       "ok": true,
@@ -84,10 +84,10 @@ window.DASH_DATA = {
         {
           "name": "7天",
           "usedPct": 37,
-          "resetAt": "2026-12-06T20:00:00.390+08:00"
+          "resetAt": "2026-12-06T20:00:00.385+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:29:38.875+08:00",
+      "fetchedAt": "2026-12-01T15:39:52.560+08:00",
       "error": null
     }
   },
