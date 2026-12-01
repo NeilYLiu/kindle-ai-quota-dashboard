@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T01:48:59.642+08:00",
+  "updatedAt": "2026-12-02T01:59:16.473+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南东南风",
     "place": "Pootung",
     "observedAt": "2026-12-02T00:58:16.713+08:00",
-    "fetchedAt": "2026-12-02T01:48:59.642+08:00",
+    "fetchedAt": "2026-12-02T01:59:16.473+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-02T01:48:57.914+08:00"
+      "lastAttemptAt": "2026-12-02T01:59:05.374+08:00"
     },
     "codex": {
       "ok": true,
@@ -51,13 +51,11 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 95,
-          "resetAt": "2026-12-02T03:51:16.000+08:00"
+          "resetAt": "2026-12-02T03:51:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T01:38:49.942+08:00",
-      "error": "Codex 额度采集失败（详情见本机 stderr）",
-      "stale": true,
-      "lastAttemptAt": "2026-12-02T01:48:57.929+08:00"
+      "fetchedAt": "2026-12-02T01:59:05.390+08:00",
+      "error": null
     },
     "claude84": {
       "ok": true,
@@ -77,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-02T01:48:57.930+08:00"
+      "lastAttemptAt": "2026-12-02T01:59:05.391+08:00"
     },
     "claude72": {
       "ok": true,
@@ -86,10 +84,10 @@ window.DASH_DATA = {
         {
           "name": "7天",
           "usedPct": 43,
-          "resetAt": "2026-12-06T20:00:00.041+08:00"
+          "resetAt": "2026-12-06T19:59:59.876+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T01:48:57.931+08:00",
+      "fetchedAt": "2026-12-02T01:59:05.392+08:00",
       "error": null
     }
   },
