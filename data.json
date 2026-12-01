@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:19:32.543+08:00",
+  "updatedAt": "2026-12-01T15:29:46.210+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
@@ -10,8 +10,8 @@
     "windKph": 4,
     "windDir": "南东南风",
     "place": "Shanghaishih",
-    "observedAt": "2026-12-01T15:19:24.407+08:00",
-    "fetchedAt": "2026-12-01T15:19:32.543+08:00",
+    "observedAt": "2026-12-01T15:29:38.811+08:00",
+    "fetchedAt": "2026-12-01T15:29:46.210+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T15:19:24.449+08:00"
+      "lastAttemptAt": "2026-12-01T15:29:38.849+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@
       "windows": [
         {
           "name": "周",
-          "usedPct": 89,
-          "resetAt": "2026-12-02T03:51:15.000+08:00"
+          "usedPct": 90,
+          "resetAt": "2026-12-02T03:51:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:19:24.469+08:00",
+      "fetchedAt": "2026-12-01T15:29:38.873+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T15:19:24.471+08:00"
+      "lastAttemptAt": "2026-12-01T15:29:38.875+08:00"
     },
     "claude72": {
       "ok": true,
@@ -83,14 +83,12 @@
       "windows": [
         {
           "name": "7天",
-          "usedPct": 36,
-          "resetAt": "2026-12-06T19:59:59.795+08:00"
+          "usedPct": 37,
+          "resetAt": "2026-12-06T20:00:00.390+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T14:38:26.068+08:00",
-      "error": "SSH 连接超时（机器不在线或网络不通）",
-      "stale": true,
-      "lastAttemptAt": "2026-12-01T15:19:24.472+08:00"
+      "fetchedAt": "2026-12-01T15:29:38.875+08:00",
+      "error": null
     }
   },
   "providerTypes": {
