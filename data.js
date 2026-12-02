@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T21:27:04.280+08:00",
+  "updatedAt": "2026-12-02T21:37:13.683+08:00",
   "weather": {
     "ok": true,
     "description": "局部阵雨",
     "iconKey": "rain",
-    "tempC": 19,
+    "tempC": 18,
     "feelsLikeC": 19,
-    "humidity": 81,
-    "windKph": 8,
-    "windDir": "南西南风",
-    "place": "Yangpu",
-    "observedAt": "2026-12-02T21:26:59.684+08:00",
-    "fetchedAt": "2026-12-02T21:27:04.280+08:00",
+    "humidity": 83,
+    "windKph": 7,
+    "windDir": "西南风",
+    "place": "Pootung",
+    "observedAt": "2026-12-02T21:37:10.733+08:00",
+    "fetchedAt": "2026-12-02T21:37:13.683+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-02T21:26:59.734+08:00"
+      "lastAttemptAt": "2026-12-02T21:37:10.775+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 32,
+          "usedPct": 33,
           "resetAt": "2026-12-09T12:59:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T21:26:59.756+08:00",
+      "fetchedAt": "2026-12-02T21:37:10.799+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-02T21:26:59.758+08:00"
+      "lastAttemptAt": "2026-12-02T21:37:10.800+08:00"
     },
     "claude72": {
       "ok": true,
@@ -84,10 +84,10 @@ window.DASH_DATA = {
         {
           "name": "7天",
           "usedPct": 54,
-          "resetAt": "2026-12-06T20:00:00.292+08:00"
+          "resetAt": "2026-12-06T20:00:00.329+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T21:26:59.758+08:00",
+      "fetchedAt": "2026-12-02T21:37:10.801+08:00",
       "error": null
     }
   },
