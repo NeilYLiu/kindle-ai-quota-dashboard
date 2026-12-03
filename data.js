@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T20:30:12.884+08:00",
+  "updatedAt": "2026-12-03T20:40:23.322+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
     "iconKey": "rain",
-    "tempC": 16,
-    "feelsLikeC": 14,
-    "humidity": 75,
-    "windKph": 13,
+    "tempC": 15,
+    "feelsLikeC": 13,
+    "humidity": 82,
+    "windKph": 9,
     "windDir": "北东北风",
-    "place": "Yangpu",
-    "observedAt": "2026-12-03T20:30:10.901+08:00",
-    "fetchedAt": "2026-12-03T20:30:12.884+08:00",
+    "place": "Pootung",
+    "observedAt": "2026-12-03T20:40:20.093+08:00",
+    "fetchedAt": "2026-12-03T20:40:23.323+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-03T20:30:10.966+08:00"
+      "lastAttemptAt": "2026-12-03T20:40:20.145+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 16,
+          "usedPct": 17,
           "resetAt": "2026-12-10T15:57:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T20:30:10.993+08:00",
+      "fetchedAt": "2026-12-03T20:40:20.167+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-03T20:30:10.995+08:00"
+      "lastAttemptAt": "2026-12-03T20:40:20.169+08:00"
     },
     "claude72": {
       "ok": true,
@@ -84,10 +84,10 @@ window.DASH_DATA = {
         {
           "name": "7天",
           "usedPct": 77,
-          "resetAt": "2026-12-06T20:00:00.189+08:00"
+          "resetAt": "2026-12-06T20:00:00.372+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T20:30:10.996+08:00",
+      "fetchedAt": "2026-12-03T20:40:20.170+08:00",
       "error": null
     }
   },
