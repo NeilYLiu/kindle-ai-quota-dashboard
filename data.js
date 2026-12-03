@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T15:24:23.915+08:00",
+  "updatedAt": "2026-12-03T15:34:32.801+08:00",
   "weather": {
     "ok": true,
-    "description": "局部阵雨",
+    "description": "Smoky haze",
     "iconKey": "rain",
-    "tempC": 20,
-    "feelsLikeC": 18,
-    "humidity": 66,
-    "windKph": 13,
-    "windDir": "北西北风",
+    "tempC": 18,
+    "feelsLikeC": 16,
+    "humidity": 67,
+    "windKph": 14,
+    "windDir": "北风",
     "place": "Pootung",
-    "observedAt": "2026-12-03T15:24:20.656+08:00",
-    "fetchedAt": "2026-12-03T15:24:23.915+08:00",
+    "observedAt": "2026-12-03T15:34:30.261+08:00",
+    "fetchedAt": "2026-12-03T15:34:32.802+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-03T15:24:20.714+08:00"
+      "lastAttemptAt": "2026-12-03T15:34:30.319+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 8,
           "resetAt": "2026-12-10T13:58:50.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T15:24:20.741+08:00",
+      "fetchedAt": "2026-12-03T15:34:30.344+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-03T15:24:20.742+08:00"
+      "lastAttemptAt": "2026-12-03T15:34:30.346+08:00"
     },
     "claude72": {
       "ok": true,
@@ -83,11 +83,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "7天",
-          "usedPct": 69,
-          "resetAt": "2026-12-06T19:59:59.672+08:00"
+          "usedPct": 70,
+          "resetAt": "2026-12-06T20:00:00.428+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T15:24:20.743+08:00",
+      "fetchedAt": "2026-12-03T15:34:30.347+08:00",
       "error": null
     }
   },
