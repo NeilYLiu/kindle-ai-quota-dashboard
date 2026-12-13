@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T13:20:16.913+08:00",
+  "updatedAt": "2026-12-13T13:30:25.989+08:00",
   "weather": {
     "ok": true,
     "description": "中雨",
     "iconKey": "rain",
     "tempC": 13,
     "feelsLikeC": 11,
-    "humidity": 97,
-    "windKph": 12,
+    "humidity": 95,
+    "windKph": 16,
     "windDir": "东北风",
     "place": "Pootung",
-    "observedAt": "2026-12-13T13:20:13.821+08:00",
-    "fetchedAt": "2026-12-13T13:20:16.913+08:00",
+    "observedAt": "2026-12-13T13:30:23.001+08:00",
+    "fetchedAt": "2026-12-13T13:30:25.989+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-13T13:20:13.864+08:00"
+      "lastAttemptAt": "2026-12-13T13:30:23.039+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@
           "resetAt": "2026-12-19T12:37:27.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T13:20:13.884+08:00",
+      "fetchedAt": "2026-12-13T13:30:23.061+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-13T13:20:13.886+08:00"
+      "lastAttemptAt": "2026-12-13T13:30:23.063+08:00"
     },
     "claude72": {
       "ok": true,
@@ -84,10 +84,10 @@
         {
           "name": "7天",
           "usedPct": 96,
-          "resetAt": "2026-12-13T20:00:00.263+08:00"
+          "resetAt": "2026-12-13T20:00:00.087+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T13:20:13.887+08:00",
+      "fetchedAt": "2026-12-13T13:30:23.064+08:00",
       "error": null
     }
   },
