@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:35:00.498+08:00",
+  "updatedAt": "2026-12-21T07:45:09.171+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
@@ -10,8 +10,8 @@
     "windKph": 8,
     "windDir": "西西北风",
     "place": "Pootung",
-    "observedAt": "2026-12-21T07:34:57.180+08:00",
-    "fetchedAt": "2026-12-21T07:35:00.498+08:00",
+    "observedAt": "2026-12-21T07:45:06.423+08:00",
+    "fetchedAt": "2026-12-21T07:45:09.171+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-21T07:34:57.221+08:00"
+      "lastAttemptAt": "2026-12-21T07:45:06.465+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@
           "resetAt": "2026-12-27T06:00:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T07:34:57.242+08:00",
+      "fetchedAt": "2026-12-21T07:45:06.480+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-21T07:34:57.243+08:00"
+      "lastAttemptAt": "2026-12-21T07:45:06.481+08:00"
     },
     "claude72": {
       "ok": true,
@@ -88,9 +88,9 @@
         }
       ],
       "fetchedAt": "2026-12-21T05:02:38.145+08:00",
-      "error": "远端用量文件已过期（173 分钟未更新，检查 agent 是否在运行）",
+      "error": "远端用量文件已过期（183 分钟未更新，检查 agent 是否在运行）",
       "stale": true,
-      "lastAttemptAt": "2026-12-21T07:34:57.244+08:00"
+      "lastAttemptAt": "2026-12-21T07:45:06.482+08:00"
     }
   },
   "providerTypes": {
