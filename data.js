@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:47:16.728+08:00",
+  "updatedAt": "2026-12-21T19:57:25.842+08:00",
   "weather": {
     "ok": true,
     "description": "Smoke",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 4,
     "windDir": "东风",
     "place": "Pootung",
-    "observedAt": "2026-12-21T19:47:11.704+08:00",
-    "fetchedAt": "2026-12-21T19:47:16.728+08:00",
+    "observedAt": "2026-12-21T19:57:22.476+08:00",
+    "fetchedAt": "2026-12-21T19:57:25.842+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-21T19:47:11.745+08:00"
+      "lastAttemptAt": "2026-12-21T19:57:22.507+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T06:00:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:47:11.760+08:00",
+      "fetchedAt": "2026-12-21T19:57:22.522+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-21T19:47:11.761+08:00"
+      "lastAttemptAt": "2026-12-21T19:57:22.523+08:00"
     },
     "claude72": {
       "ok": true,
@@ -87,7 +87,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:47:11.762+08:00",
+      "fetchedAt": "2026-12-21T19:57:22.524+08:00",
       "error": null
     }
   },
