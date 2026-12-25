@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:26:45.000+08:00",
+  "updatedAt": "2026-12-25T18:36:54.072+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
@@ -10,8 +10,8 @@
     "windKph": 19,
     "windDir": "北西北风",
     "place": "Pootung",
-    "observedAt": "2026-12-25T18:26:43.808+08:00",
-    "fetchedAt": "2026-12-25T18:26:45.000+08:00",
+    "observedAt": "2026-12-25T18:36:50.276+08:00",
+    "fetchedAt": "2026-12-25T18:36:54.072+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T18:26:43.855+08:00"
+      "lastAttemptAt": "2026-12-25T18:36:50.327+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@
       "windows": [
         {
           "name": "周",
-          "usedPct": 64,
+          "usedPct": 65,
           "resetAt": "2026-12-27T06:00:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:26:43.879+08:00",
+      "fetchedAt": "2026-12-25T18:36:50.347+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T18:26:43.880+08:00"
+      "lastAttemptAt": "2026-12-25T18:36:50.349+08:00"
     },
     "claude72": {
       "ok": true,
@@ -87,10 +87,8 @@
           "resetAt": "2026-12-27T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:16:35.359+08:00",
-      "error": "用量接口返回 HTTP 401",
-      "stale": true,
-      "lastAttemptAt": "2026-12-25T18:26:43.881+08:00"
+      "fetchedAt": "2026-12-25T18:36:50.349+08:00",
+      "error": null
     }
   },
   "providerTypes": {
