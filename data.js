@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T23:09:55.798+08:00",
+  "updatedAt": "2026-12-25T23:20:02.715+08:00",
   "weather": {
     "ok": true,
-    "description": "Smoky haze",
-    "iconKey": "rain",
-    "tempC": 4,
-    "feelsLikeC": 0,
-    "humidity": 50,
-    "windKph": 20,
-    "windDir": "北西北风",
+    "description": "局部多云",
+    "iconKey": "cloudy",
+    "tempC": 3,
+    "feelsLikeC": -2,
+    "humidity": 52,
+    "windKph": 19,
+    "windDir": "西北风",
     "place": "Pootung",
-    "observedAt": "2026-12-25T23:09:50.638+08:00",
-    "fetchedAt": "2026-12-25T23:09:55.798+08:00",
+    "observedAt": "2026-12-25T23:20:00.957+08:00",
+    "fetchedAt": "2026-12-25T23:20:02.715+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T23:09:50.669+08:00"
+      "lastAttemptAt": "2026-12-25T23:20:01.006+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,10 +54,8 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T06:00:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T22:59:44.777+08:00",
-      "error": "Codex 额度采集失败（详情见本机 stderr）",
-      "stale": true,
-      "lastAttemptAt": "2026-12-25T23:09:50.691+08:00"
+      "fetchedAt": "2026-12-25T23:20:01.030+08:00",
+      "error": null
     },
     "claude84": {
       "ok": true,
@@ -77,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T23:09:50.692+08:00"
+      "lastAttemptAt": "2026-12-25T23:20:01.032+08:00"
     },
     "claude72": {
       "ok": true,
@@ -89,7 +87,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-27T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T23:09:50.692+08:00",
+      "fetchedAt": "2026-12-25T23:20:01.033+08:00",
       "error": null
     }
   },
