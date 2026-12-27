@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T14:37:23.161+08:00",
+  "updatedAt": "2026-12-27T14:47:30.208+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 12,
     "windDir": "西风",
     "place": "Pootung",
-    "observedAt": "2026-12-27T14:37:21.442+08:00",
-    "fetchedAt": "2026-12-27T14:37:23.161+08:00",
+    "observedAt": "2026-12-27T14:47:28.056+08:00",
+    "fetchedAt": "2026-12-27T14:47:30.208+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2026-12-27T14:37:21.484+08:00"
+      "lastAttemptAt": "2026-12-27T14:47:28.097+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 10,
-          "resetAt": "2027-01-03T06:45:48.000+08:00"
+          "usedPct": 11,
+          "resetAt": "2027-01-03T06:45:49.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T14:37:21.502+08:00",
+      "fetchedAt": "2026-12-27T14:47:28.118+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "凭据已过期，需要在这台机器上重新登录 Claude",
       "stale": true,
-      "lastAttemptAt": "2026-12-27T14:37:21.504+08:00"
+      "lastAttemptAt": "2026-12-27T14:47:28.120+08:00"
     },
     "claude72": {
       "ok": true,
@@ -83,14 +83,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "7天",
-          "usedPct": 37,
+          "usedPct": 38,
           "resetAt": "2026-12-27T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T12:46:01.223+08:00",
-      "error": "钥匙串凭据中没有 accessToken",
-      "stale": true,
-      "lastAttemptAt": "2026-12-27T14:37:21.505+08:00"
+      "fetchedAt": "2026-12-27T14:47:28.121+08:00",
+      "error": null
     }
   },
   "providerTypes": {
