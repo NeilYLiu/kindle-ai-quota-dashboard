@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T16:52:54.758+08:00",
+  "updatedAt": "2027-01-01T17:55:32.896+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北西北风",
     "place": "Pootung",
     "observedAt": "2027-01-01T16:32:01.487+08:00",
-    "fetchedAt": "2027-01-01T16:52:54.758+08:00",
+    "fetchedAt": "2027-01-01T17:55:32.896+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T16:52:53.125+08:00"
+      "lastAttemptAt": "2027-01-01T17:55:24.784+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:07:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T16:52:53.146+08:00",
+      "fetchedAt": "2027-01-01T17:55:24.805+08:00",
       "error": null
     },
     "claude84": {
@@ -73,9 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
-      "error": "远端拒绝连接（SSH 服务未开）",
+      "error": "SSH 连接超时（机器不在线或网络不通）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T16:52:53.148+08:00"
+      "lastAttemptAt": "2027-01-01T17:55:24.806+08:00"
     },
     "claude72": {
       "ok": true,
@@ -87,10 +87,10 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T16:32:01.547+08:00",
-      "error": "请求用量接口失败（网络或超时）",
+      "fetchedAt": "2027-01-01T17:24:37.389+08:00",
+      "error": "SSH 连接超时（机器不在线或网络不通）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T16:52:53.149+08:00"
+      "lastAttemptAt": "2027-01-01T17:55:24.808+08:00"
     }
   },
   "providerTypes": {
