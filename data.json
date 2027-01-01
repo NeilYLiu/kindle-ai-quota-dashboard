@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:01:19.411+08:00",
+  "updatedAt": "2027-01-02T01:11:32.558+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
@@ -10,8 +10,8 @@
     "windKph": 11,
     "windDir": "西北风",
     "place": "Pootung",
-    "observedAt": "2027-01-02T01:01:11.313+08:00",
-    "fetchedAt": "2027-01-02T01:01:19.411+08:00",
+    "observedAt": "2027-01-02T01:11:24.494+08:00",
+    "fetchedAt": "2027-01-02T01:11:32.559+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T01:01:11.347+08:00"
+      "lastAttemptAt": "2027-01-02T01:11:24.528+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@
           "resetAt": "2027-01-08T09:07:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T01:01:11.362+08:00",
+      "fetchedAt": "2027-01-02T01:11:24.543+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "SSH 连接超时（机器不在线或网络不通）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T01:01:11.364+08:00"
+      "lastAttemptAt": "2027-01-02T01:11:24.545+08:00"
     },
     "claude72": {
       "ok": true,
@@ -83,11 +83,11 @@
       "windows": [
         {
           "name": "7天",
-          "usedPct": 56,
+          "usedPct": 57,
           "resetAt": "2027-01-03T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T01:01:11.365+08:00",
+      "fetchedAt": "2027-01-02T01:11:24.545+08:00",
       "error": null
     }
   },
