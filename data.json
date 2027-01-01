@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T20:18:53.217+08:00",
+  "updatedAt": "2027-01-01T20:29:06.793+08:00",
   "weather": {
     "ok": true,
-    "description": "局部多云",
-    "iconKey": "cloudy",
-    "tempC": 1,
-    "feelsLikeC": -3,
-    "humidity": 38,
-    "windKph": 12,
-    "windDir": "西北风",
+    "description": "Smoky haze",
+    "iconKey": "rain",
+    "tempC": 0,
+    "feelsLikeC": -4,
+    "humidity": 39,
+    "windKph": 10,
+    "windDir": "西西北风",
     "place": "Pootung",
-    "observedAt": "2027-01-01T20:18:32.803+08:00",
-    "fetchedAt": "2027-01-01T20:18:53.217+08:00",
+    "observedAt": "2027-01-01T20:28:58.702+08:00",
+    "fetchedAt": "2027-01-01T20:29:06.793+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T20:18:32.846+08:00"
+      "lastAttemptAt": "2027-01-01T20:28:58.747+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@
           "resetAt": "2027-01-08T09:07:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T20:18:32.865+08:00",
+      "fetchedAt": "2027-01-01T20:28:58.766+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "SSH 连接超时（机器不在线或网络不通）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T20:18:32.867+08:00"
+      "lastAttemptAt": "2027-01-01T20:28:58.767+08:00"
     },
     "claude72": {
       "ok": true,
@@ -88,9 +88,9 @@
         }
       ],
       "fetchedAt": "2027-01-01T17:24:37.389+08:00",
-      "error": "SSH 连接超时（机器不在线或网络不通）",
+      "error": "请求用量接口失败（网络或超时）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T20:18:32.867+08:00"
+      "lastAttemptAt": "2027-01-01T20:28:58.768+08:00"
     }
   },
   "providerTypes": {
