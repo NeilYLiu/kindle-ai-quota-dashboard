@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T09:04:50.760+08:00",
+  "updatedAt": "2027-01-01T15:00:09.833+08:00",
   "weather": {
     "ok": true,
     "description": "局部多云",
     "iconKey": "cloudy",
-    "tempC": -1,
-    "feelsLikeC": -6,
-    "humidity": 55,
+    "tempC": 1,
+    "feelsLikeC": -3,
+    "humidity": 47,
     "windKph": 17,
-    "windDir": "西北风",
-    "place": "Pootung",
-    "observedAt": "2027-01-01T09:04:48.824+08:00",
-    "fetchedAt": "2027-01-01T09:04:50.760+08:00",
+    "windDir": "北西北风",
+    "place": "Yangpu",
+    "observedAt": "2027-01-01T15:00:01.634+08:00",
+    "fetchedAt": "2027-01-01T15:00:09.833+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T09:04:48.873+08:00"
+      "lastAttemptAt": "2027-01-01T15:00:01.675+08:00"
     },
     "codex": {
       "ok": true,
@@ -50,11 +50,11 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 37,
-          "resetAt": "2027-01-06T09:40:24.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2027-01-08T09:07:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T09:04:48.894+08:00",
+      "fetchedAt": "2027-01-01T15:00:01.693+08:00",
       "error": null
     },
     "claude84": {
@@ -73,9 +73,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
-      "error": "凭据已过期，需要在这台机器上重新登录 Claude",
+      "error": "SSH 连接超时（机器不在线或网络不通）",
       "stale": true,
-      "lastAttemptAt": "2027-01-01T09:04:48.896+08:00"
+      "lastAttemptAt": "2027-01-01T15:00:01.694+08:00"
     },
     "claude72": {
       "ok": true,
@@ -88,7 +88,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2027-01-01T09:04:48.897+08:00",
-      "error": null
+      "error": "凭据已过期，需要在这台机器上重新登录 Claude",
+      "stale": true,
+      "lastAttemptAt": "2027-01-01T15:00:01.694+08:00"
     }
   },
   "providerTypes": {
