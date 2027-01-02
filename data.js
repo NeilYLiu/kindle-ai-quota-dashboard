@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T07:50:08.660+08:00",
+  "updatedAt": "2027-01-02T08:00:21.803+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 9,
     "windDir": "西西北风",
     "place": "Pootung",
-    "observedAt": "2027-01-02T07:50:00.453+08:00",
-    "fetchedAt": "2027-01-02T07:50:08.660+08:00",
+    "observedAt": "2027-01-02T08:00:13.622+08:00",
+    "fetchedAt": "2027-01-02T08:00:21.803+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T07:50:00.485+08:00"
+      "lastAttemptAt": "2027-01-02T08:00:13.656+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:07:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T07:50:00.501+08:00",
+      "fetchedAt": "2027-01-02T08:00:13.672+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "SSH 连接超时（机器不在线或网络不通）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T07:50:00.503+08:00"
+      "lastAttemptAt": "2027-01-02T08:00:13.673+08:00"
     },
     "claude72": {
       "ok": true,
@@ -87,7 +87,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T07:50:00.504+08:00",
+      "fetchedAt": "2027-01-02T08:00:13.674+08:00",
       "error": null
     }
   },
