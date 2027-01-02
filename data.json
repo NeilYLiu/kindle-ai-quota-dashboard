@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T08:51:02.796+08:00",
+  "updatedAt": "2027-01-02T09:01:10.101+08:00",
   "weather": {
     "ok": true,
     "description": "Smoky haze",
     "iconKey": "rain",
     "tempC": -1,
     "feelsLikeC": -4,
-    "humidity": 42,
+    "humidity": 44,
     "windKph": 9,
-    "windDir": "西西北风",
+    "windDir": "西风",
     "place": "Pootung",
-    "observedAt": "2027-01-02T08:51:00.445+08:00",
-    "fetchedAt": "2027-01-02T08:51:02.796+08:00",
+    "observedAt": "2027-01-02T09:01:08.129+08:00",
+    "fetchedAt": "2027-01-02T09:01:10.101+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T08:51:00.517+08:00"
+      "lastAttemptAt": "2027-01-02T09:01:08.166+08:00"
     },
     "codex": {
       "ok": true,
@@ -54,7 +54,7 @@
           "resetAt": "2027-01-08T09:07:52.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T08:51:00.538+08:00",
+      "fetchedAt": "2027-01-02T09:01:08.188+08:00",
       "error": null
     },
     "claude84": {
@@ -75,7 +75,7 @@
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
       "error": "远端拒绝连接（SSH 服务未开）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T08:51:00.540+08:00"
+      "lastAttemptAt": "2027-01-02T09:01:08.190+08:00"
     },
     "claude72": {
       "ok": true,
@@ -87,7 +87,7 @@
           "resetAt": "2027-01-03T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T08:51:00.540+08:00",
+      "fetchedAt": "2027-01-02T09:01:08.191+08:00",
       "error": null
     }
   },
