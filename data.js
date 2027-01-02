@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T13:55:15.356+08:00",
+  "updatedAt": "2027-01-02T14:06:10.068+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 12,
     "windDir": "西西北风",
     "place": "Pootung",
-    "observedAt": "2027-01-02T13:55:07.257+08:00",
-    "fetchedAt": "2027-01-02T13:55:15.356+08:00",
+    "observedAt": "2027-01-02T14:05:33.362+08:00",
+    "fetchedAt": "2027-01-02T14:06:10.068+08:00",
     "error": null
   },
   "quote": {
@@ -42,7 +42,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-10-10T20:45:20.704+08:00",
       "error": "钥匙串与凭据文件都不可用（详情见本机 stderr）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T13:55:07.300+08:00"
+      "lastAttemptAt": "2027-01-02T14:05:37.948+08:00"
     },
     "codex": {
       "ok": true,
@@ -55,7 +55,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2027-01-02T13:55:07.320+08:00",
-      "error": null
+      "error": "Codex 额度采集失败（详情见本机 stderr）",
+      "stale": true,
+      "lastAttemptAt": "2027-01-02T14:05:39.993+08:00"
     },
     "claude84": {
       "ok": true,
@@ -73,9 +75,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-10-10T20:45:20.778+08:00",
-      "error": "SSH 连接超时（机器不在线或网络不通）",
+      "error": "远端拒绝连接（SSH 服务未开）",
       "stale": true,
-      "lastAttemptAt": "2027-01-02T13:55:07.323+08:00"
+      "lastAttemptAt": "2027-01-02T14:05:39.997+08:00"
     },
     "claude72": {
       "ok": true,
@@ -87,7 +89,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T20:00:00.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T13:55:07.324+08:00",
+      "fetchedAt": "2027-01-02T14:05:40.292+08:00",
       "error": null
     }
   },
